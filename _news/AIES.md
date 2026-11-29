@@ -1,7 +1,7 @@
 ---
 layout: post
-date: 2026-08-01
+date: 2026-10-11
 inline: true
 related_posts: false
 ---
-Excited to share that our paper "AI Localism - Counter Imaginaries from City AI Governance" was accepted to AIES 2026! 
+Presented our paper *AI Localism - Counter Imaginaries from City AI Governance* at AIES 2026! 
